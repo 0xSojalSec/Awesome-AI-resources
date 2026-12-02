@@ -259,6 +259,7 @@ Model Context Protocol servers and integrations for enhanced AI capabilities.
 - [GitLab-MCP-Server](https://github.com/owayo/gitlab-mcp-server) - Model Context Protocol (MCP) server that provides integration with GitLab
 - [Desktop Commander MCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) - MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - Playwright Tools for MCP
+- [ViralForge](https://github.com/fendouai/ViralForge) — Analyze local video structure and export editable VFML projects through stdio MCP.
 - [Web Accessibility-Testing MCP Server](https://github.com/ronantakizawa/a11ymcp) - An MCP (Model Context Protocol) server that gives LLMs access to web accessibility testing APIs
 - [ghidraMCP](https://github.com/LaurieWired/GhidraMCP) - An Model Context Protocol server for allowing LLMs to autonomously reverse engineer applications
 - [Deebo](https://github.com/snagasuri/deebo-prototype) - An autonomous debugging system built for integration into coding agent workflows using the Model Context Protocol (MCP)
