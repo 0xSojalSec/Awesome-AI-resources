@@ -356,6 +356,7 @@ Specialized language models and AI engines designed for coding and development t
 - [O1-CODER](https://github.com/ADaM-BJTU/O1-CODER) - AN O1 REPLICATION FOR CODING
 - [lsp-ai](https://github.com/SilasMarvin/lsp-ai) - An open-source language server that serves as a backend for AI-powered functionality, designed to assist and empower software engineers, not replace them
 - [rift](https://github.com/morph-labs/rift) - An AI-native language server for your personal AI software engineer
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat, no sign-up needed; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, API available. All models trained by Seb AI Inc.
 - [FireCoder](https://github.com/FireCoderAI/firecoder) - your self-hosted AI assistant, purpose-built to optimize your coding experience directly on your local machine.
 
 ## Development Workflows & Agents
